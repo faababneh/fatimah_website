@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me - Fatimah Musab</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7e6ff;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #cba6f7;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    nav {
+      background-color: #e3c6ff;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #4b0082;
+      text-decoration: none;
+      margin: 10px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff66b2;
+    }
+
+    .content {
+      width: 80%;
+      margin: 30px auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #6a0dad;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #cba6f7;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    button {
+      background-color: #cba6f7;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 15px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #b28fe0;
+    }
+
+    footer {
+      background-color: #cba6f7;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Contact Me</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="contact.html">Contact Me</a>
+  </nav>
+
+  <div class="content">
+    <h2>Get in Touch</h2>
+    <form id="contactForm">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name">
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email">
+
+      <label for="country">Country:</label>
+      <select id="country" name="country">
+        <option value="">Select your country</option>
+        <option>Jordan</option>
+        <option>Saudi Arabia</option>
+        <option>UAE</option>
+        <option>Egypt</option>
+        <option>Other</option>
+      </select>
+
+      <label for="comments">Comments:</label>
+      <textarea id="comments" name="comments" rows="4"></textarea>
+
+      <button type="button" onclick="validateForm()">Submit</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2025 Fatimah Musab</p>
+  </footer>
+
+  <script>
+    function validateForm() {
+      var name = document.getElementById("name").value.trim();
+      var email = document.getElementById("email").value.trim();
+      var country = document.getElementById("country").value;
+      var comments = document.getElementById("comments").value.trim();
+
+      if (name === "" || email === "" || country === "" || comments === "") {
+        alert("Please fill in all fields before submitting.");
+      } else {
+        alert("Form submitted successfully! Thank you for contacting me.");
+        document.getElementById("contactForm").reset();
+      }
+    }
+  </script>
+
+</body>
+</html>
